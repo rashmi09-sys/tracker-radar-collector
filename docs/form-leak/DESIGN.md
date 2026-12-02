@@ -1,6 +1,6 @@
 # FormLeakCollector: pre-submission form disclosure detection
 
-Status: research prototype in a personal fork. Not submitted upstream; not affiliated with or endorsed by DuckDuckGo.
+Status: research prototype in a personal fork. Not submitted upstream; not affiliated with or endorsed by DuckDuckGo. Built with extensive AI assistance (Claude); the author designed the experiments and reviewed the results.
 Base: `duckduckgo/tracker-radar-collector` at `fa45ed0` (2026-11-19).
 
 ## Problem
