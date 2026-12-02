@@ -35,6 +35,12 @@ program
     )
     .option('--chromium-version <version_number>', 'use custom version of chromium')
     .option('--selenium-hub <url>', 'selenium hub endpoint to request browsers from')
+    .option(
+        '--form-leak-synthetic',
+        'formLeak collector: type synthetic email/phone values into forms on authorised test hosts (never submits). Off by default.',
+    )
+    .option('--form-leak-allowed-hosts <list>', 'formLeak collector: comma separated hosts where typing is authorised (e.g. "*.localhost")')
+    .option('--form-leak-trackers <path>', 'formLeak collector: file with known tracker domains, one per line')
     .parse(process.argv);
 
 /**
@@ -233,6 +239,22 @@ const collectorFlags = {
     autoconsentAction: program.opts().autoconsentAction,
     enableAsyncStacktraces: true, // this flag is disabled during retries
     shortTimeouts: false,
+    formLeak: {
+        enabled: Boolean(program.opts().formLeakSynthetic),
+        allowedHosts: program.opts().formLeakAllowedHosts
+            ? program
+                  .opts()
+                  .formLeakAllowedHosts.split(',')
+                  .map((/** @type {string} */ h) => h.trim())
+            : undefined,
+        trackerDomains: program.opts().formLeakTrackers
+            ? fs
+                  .readFileSync(program.opts().formLeakTrackers, 'utf8')
+                  .split('\n')
+                  .map((l) => l.trim())
+                  .filter((l) => l && !l.startsWith('#'))
+            : undefined,
+    },
 };
 /**
  * @type {BaseCollector[]}

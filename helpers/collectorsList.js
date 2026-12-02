@@ -44,6 +44,7 @@ module.exports = {
  * @property {import('../collectors/CookiePopupsCollector').CookiePopupsCollectorResult=} cookiepopups
  * @property {import('../collectors/CookieCollector').CookieData[]=} cookies
  * @property {{ present: string[], visible: string[]}=} elements
+ * @property {import('../collectors/FormLeakCollector').FormLeakReport=} formLeak
  * @property {import('../collectors/RequestCollector').RequestData[]=} requests
  * @property {string=} screenshots
  * @property {import('../collectors/TargetCollector').TargetData[]=} targets

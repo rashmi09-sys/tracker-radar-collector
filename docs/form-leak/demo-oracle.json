@@ -1,0 +1,77 @@
+{
+ "run": "CLI",
+ "verifiedCases": [
+  "F1",
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L6",
+  "L7",
+  "P1",
+  "P2"
+ ],
+ "arrivals": [
+  {
+   "case": "L1",
+   "host": "tracker.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L6",
+   "host": "tracker.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L3",
+   "host": "shop.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "N1",
+   "host": "shop.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "N2",
+   "host": "tracker.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L2",
+   "host": "collect.shop.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L4",
+   "host": "pixel.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L5",
+   "host": "tracker.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "L7",
+   "host": "ws.tracker.localhost",
+   "transport": "websocket"
+  },
+  {
+   "case": "P1",
+   "host": "tracker.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "P2",
+   "host": "collect.shop.localhost",
+   "transport": "http"
+  },
+  {
+   "case": "F1",
+   "host": "forms.vendor.localhost",
+   "transport": "http"
+  }
+ ]
+}

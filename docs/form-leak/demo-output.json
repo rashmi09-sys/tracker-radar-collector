@@ -1,0 +1,258 @@
+{
+  "initialUrl": "http://shop.localhost:8765/leak?run=CLI",
+  "finalUrl": "http://shop.localhost:8765/leak?run=CLI",
+  "timeout": false,
+  "testStarted": 1796202921070,
+  "testFinished": 1796202929387,
+  "data": {
+    "formLeak": {
+      "status": "completed",
+      "fieldsFilled": {
+        "email": 2,
+        "phone": 1
+      },
+      "framesSkippedUnauthorised": 0,
+      "submitEventObserved": false,
+      "requestsObserved": 15,
+      "requestsDropped": 0,
+      "requestBodiesUnavailable": 0,
+      "findings": [
+        {
+          "identifier": "email",
+          "receiver": "http://tracker.localhost:8765/r/L1",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "tracker.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "Fetch",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "plain(raw)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://collect.shop.localhost:8765/r/L2",
+          "queryRemoved": true,
+          "relation": "same-site",
+          "receiverSite": "shop.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "Ping",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "sha256-hex(norm)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://shop.localhost:8765/r/L3",
+          "queryRemoved": true,
+          "relation": "same-origin",
+          "receiverSite": "shop.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "GET",
+          "resourceType": "Image",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "sha256-hex(norm)"
+          ],
+          "locations": [
+            "url"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://pixel.localhost:8765/tr",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "pixel.localhost",
+          "knownTracker": true,
+          "transport": "http",
+          "method": "GET",
+          "resourceType": "Image",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "sha256-hex(norm)"
+          ],
+          "locations": [
+            "url"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://tracker.localhost:8765/r/L5",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "tracker.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "GET",
+          "resourceType": "Image",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "base64(raw)",
+            "base64url(raw)",
+            "plain(raw)"
+          ],
+          "locations": [
+            "url"
+          ],
+          "decodedLayers": [
+            "base64",
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://tracker.localhost:8765/r/L6",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "tracker.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "XHR",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "sha1-hex(norm)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "ws://ws.tracker.localhost:8765/ws",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "tracker.localhost",
+          "knownTracker": false,
+          "transport": "websocket",
+          "method": "WS",
+          "resourceType": "WebSocket",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "plain(raw)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "phone",
+          "receiver": "http://tracker.localhost:8765/r/P1",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "tracker.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "Fetch",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "plain(digits)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "url"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "phone",
+          "receiver": "http://collect.shop.localhost:8765/r/P2",
+          "queryRemoved": true,
+          "relation": "same-site",
+          "receiverSite": "shop.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "Ping",
+          "frameType": "page",
+          "phase": "after-fill",
+          "transforms": [
+            "sha256-hex(e164)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "none"
+          ],
+          "evidence": "identifier-transmitted"
+        },
+        {
+          "identifier": "email",
+          "receiver": "http://forms.vendor.localhost:8765/r/F1",
+          "queryRemoved": true,
+          "relation": "cross-site",
+          "receiverSite": "vendor.localhost",
+          "knownTracker": false,
+          "transport": "http",
+          "method": "POST",
+          "resourceType": "Fetch",
+          "frameType": "iframe",
+          "phase": "after-fill",
+          "transforms": [
+            "plain(raw)"
+          ],
+          "locations": [
+            "body"
+          ],
+          "decodedLayers": [
+            "url"
+          ],
+          "evidence": "identifier-transmitted"
+        }
+      ],
+      "unsupported": [],
+      "errors": []
+    }
+  }
+}

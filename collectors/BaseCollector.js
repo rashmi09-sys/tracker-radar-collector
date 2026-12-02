@@ -59,6 +59,7 @@ class BaseCollector {
  * @property {boolean=} enableAsyncStacktraces
  * @property {import('@duckduckgo/autoconsent/lib/types').AutoAction=} autoconsentAction
  * @property {boolean=} shortTimeouts  // used to speed up unit tests
+ * @property {import('./FormLeakCollector').FormLeakFlags=} formLeak opt-in synthetic form interaction (FormLeakCollector)
  */
 
 module.exports = BaseCollector;

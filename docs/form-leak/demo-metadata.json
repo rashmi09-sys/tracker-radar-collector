@@ -1,0 +1,22 @@
+{
+  "startTime": 1796202920729,
+  "endTime": 1796202929531,
+  "result": "success",
+  "stats": {
+    "urls": 1,
+    "skipped": 0,
+    "successes": 1,
+    "failures": 0
+  },
+  "config": {
+    "dataCollectors": [
+      "formLeak"
+    ]
+  },
+  "environment": {
+    "projectVersion": "1.0.0",
+    "hostname": "vm",
+    "cpus": 2,
+    "username": "trc"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "run": "A",
+      "findings": 10,
+      "requestsObserved": 15,
+      "fieldsFilled": {
+        "email": 2,
+        "phone": 1
+      },
+      "ms": 6009
+    },
+    {
+      "run": "B",
+      "findings": 10,
+      "requestsObserved": 15,
+      "fieldsFilled": {
+        "email": 2,
+        "phone": 1
+      },
+      "ms": 5995
+    }
+  ],
+  "precision": 1,
+  "recall": 1,
+  "truePositives": 20,
+  "falsePositives": 0,
+  "falseNegatives": 0,
+  "slowPage": {
+    "timeout": true,
+    "findings": 9
+  },
+  "crawlMs": {
+    "enabled": [
+      5126,
+      5047,
+      5152
+    ],
+    "disabled": [
+      1598,
+      1587,
+      1602
+    ]
+  }
+}
